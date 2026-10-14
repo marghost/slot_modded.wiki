@@ -6,8 +6,6 @@ On the card's root: `slot.log` (last run), `slot-session.log`, and Base OS's `ba
 
 | You see | Why |
 |---|---|
-| Black screen right after pressing POWER | A short press of POWER is standby, like closing the lid. Press POWER again |
-| The console powers off after the lid was shut a while | After 3 minutes of standby slot saves and powers off; it resumes on the next start |
 | No bezel on a GB/GBC game | Stretch is on (press R1 for 1:1), or GB / GBC Bezels is set to None |
 | The original bezel with a black gap | The original 640 frame is selected; pick the RG35XXSP one in GB / GBC Bezels |
 | A favorite disappeared | The ROM file was renamed or removed. It comes back when the file returns under the same name |
