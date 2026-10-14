@@ -1,1 +1,19 @@
-Welcome to the slot_modded wiki!
+**slot_modded** is an unofficial fork of [slot](https://github.com/BrandonKowalski/slot) by Brandon Kowalski, a Game Boy-centric frontend for Anbernic handhelds. It is **tuned and tested on the Anbernic RG35XXSP** and keeps working on the other devices slot supports.
+
+## Pages
+
+- [Settings and Controls](Settings-and-Controls): every menu row and button this fork adds.
+- [SD Card Files](SD-Card-Files): files you can add or replace on the card.
+- [RG35XXSP](RG35XXSP): how the 640×480 screen is laid out and what is tuned for it.
+- [Troubleshooting](Troubleshooting): logs and the usual surprises.
+- [Building](Building): run it on a PC, build it for the console.
+
+## At a glance
+
+| Area | What the fork adds |
+|---|---|
+| Shelves | Favorites (Y) and Recents shelves, Startup Screen, each shelf remembers its game, faster scrolling |
+| In game | GB/GBC bezels (RG35XXSP-fitted by default), battery % badge, Keep FF Pitch, low-battery banners |
+| System | Standby with the lid shut, scrolling settings, Button Cheat Sheet, built-in boot logo |
+
+Install steps are in the [README](https://github.com/marghost/slot_modded#try-this-fork-on-your-device). The full list of changes is in the [CHANGELOG](https://github.com/marghost/slot_modded/blob/main/CHANGELOG.md).
