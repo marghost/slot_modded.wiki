@@ -12,8 +12,7 @@ The `Logs` folder comes with the original slot's newest launch script (`System/l
 | The original bezel with a black gap | The original 640 frame is selected; pick the RG35XXSP one in GB / GBC Bezels |
 | A favorite disappeared | The ROM file was renamed or removed. It comes back when the file returns under the same name |
 | No Recents shelf | It is hidden: MENU → General → Recents → Show. It also needs at least one game played |
-| The wallpaper stops above the bottom strip | The original slot draws its menus in a 720×480 area; on 640×480 the strip below shows the SP frame. Reported upstream ([#91](https://github.com/BrandonKowalski/slot/issues/91)) |
-| Y does nothing (the shelf shakes) | `Config/favourites.txt` could not be read or written; slot does not overwrite a file it could not read |
+| Old favorites missing after updating | `Config/favourites.txt` could not be read, so it was kept and not moved into `Config/favorites.txt`. Check it is plain text, one `platform/rom name` per line |
 
 ## Going back to the original slot
 

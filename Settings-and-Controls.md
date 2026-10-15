@@ -25,7 +25,9 @@ Everything else is the original slot's; the full list is in Settings → Button 
 | Page | Row | Values | Default |
 |---|---|---|---|
 | General | Startup Screen | Recents, Favorites, GBA, GB, GBC | GBA |
-| General | Recents (original slot) | Show / Hide | Hide, or Show if an old `recents.txt` was moved in |
+| General | Recents (original slot) | Show / Hide | Hide |
+| General | Favorites | Show / Hide the Favorites shelf (hearts are kept) | Show |
+| General | Show Titles (original slot) | Show / Hide: the shelf name fades into the selected game's name | Hide |
 | Main | Button Cheat Sheet | 4 pages of shortcuts, B closes it. Also in the in-game menu | – |
 | Screen | GB / GBC Bezels → GB, GBC | the PNGs in the bezel folder, or None | the shipped bezel for the screen |
 | Gameplay | Keep FF Pitch | On / Off (needs Fast Forward Sound On). Also in game: MENU → Settings → Gameplay | Off |
