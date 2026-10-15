@@ -12,8 +12,8 @@
 
 | Area | What the fork adds |
 |---|---|
-| Shelves | Favorites shelf (Y), Startup Screen, each shelf remembers its game, faster scrolling |
+| Shelves | Favorite heart (or your own sticker), Favorites Show/Hide, Startup Screen, each shelf remembers its game, faster scrolling |
 | In game | GB/GBC bezels (RG35XXSP-fitted by default), battery % badge, Keep FF Pitch, low-battery banners, Button Cheat Sheet in the in-game menu |
-| System | Standby with the lid shut, Button Cheat Sheet, built-in boot logo |
+| System | Standby with the lid shut, Button Cheat Sheet, fullscreen menus on 4:3 screens, built-in boot logo |
 
 Install steps are in the [README](https://github.com/marghost/slot_modded#try-this-fork-on-your-device). The full list of changes is in the [CHANGELOG](https://github.com/marghost/slot_modded/blob/main/CHANGELOG.md).

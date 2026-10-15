@@ -11,6 +11,7 @@ The `Logs` folder comes with the original slot's newest launch script (`System/l
 | No bezel on a GB/GBC game | Stretch is on (press R1 for 1:1), or GB / GBC Bezels is set to None |
 | The original bezel with a black gap | The original 640 frame is selected; pick the RG35XXSP one in GB / GBC Bezels |
 | A favorite disappeared | The ROM file was renamed or removed. It comes back when the file returns under the same name |
+| No Favorites shelf | It is hidden (MENU → General → Favorites → Show), or no game is a favorite yet: press Y on a game |
 | No Recents shelf | It is hidden: MENU → General → Recents → Show. It also needs at least one game played |
 | Old favorites missing after updating | `Config/favourites.txt` could not be read, so it was kept and not moved into `Config/favorites.txt`. Check it is plain text, one `platform/rom name` per line |
 

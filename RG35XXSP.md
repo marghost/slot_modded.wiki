@@ -1,9 +1,9 @@
 ## Screen layout (640×480)
 
-slot draws everything on a 720×480 canvas, the RG SP's own size. On the RG35XXSP:
+slot uses two layouts on the RG35XXSP:
 
-- The canvas is scaled to **640×427 at the top** of the screen (×0.889).
-- The **53 px strip below** shows the GBA SP frame (`System/bezels/640x480.png`) with the battery % badge in its right corner.
+- **Full screen (640×480)**: the shelves, Settings, About, Date & Time, the Button Cheat Sheet and the in-game menu are drawn at the screen's own size, with no strip.
+- **Framed**, while a game plays and in the save state switcher: the game is drawn on a 720×480 canvas, the RG SP's own size, scaled to **640×427 at the top** of the screen (×0.889). The **53 px strip below** shows the GBA SP frame (`System/bezels/640x480.png`) with the battery % badge in its right corner. The frame slides in when a game starts and out when it is ejected.
 - A GB/GBC game at 1:1 is drawn at 3× on the canvas (480×432), which lands at **x 106.7–533.3, y 21.4–405.7** on the screen.
 
 ## What is tuned for it
