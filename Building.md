@@ -7,7 +7,7 @@ cargo build --release -p slot
 env SLOT_ROOT=./sdcard SLOT_WINDOW=640x480 SLOT_CORE=target/host-core/mgba_libretro.so ./target/release/slot
 ```
 
-- `SLOT_WINDOW=640x480` matches the RG35XXSP (SP frame strip, 640 bezels). `720x480` matches the RG SP; `1280x960` is a larger 4:3 window.
+- `SLOT_WINDOW=640x480` matches the RG35XXSP (SP frame strip, Classic bezels). `720x480` matches the RG SP; `1280x960` is a larger 4:3 window.
 - Without `SLOT_CORE` (a Linux mgba libretro core) games show a test pattern.
 - Keys: arrows = D-pad, Z/X = A/B, C/V = X/Y, A/S = L1/R1, Q/W = L2/R2, Enter = START, Right Shift = SELECT, Tab = MENU.
 
