@@ -29,7 +29,8 @@ Everything else is the original slot's; the full list is in Settings → Button 
 | General | Favorites | Show / Hide the Favorites shelf (hearts are kept) | Show |
 | General | Show Titles (original slot) | Show / Hide: the shelf name fades into the selected game's name | Hide |
 | Main | Button Cheat Sheet | 4 pages of shortcuts: Left/Right or L1/R1 change page, B closes it. Also in the in-game menu and on START in the save state switcher | – |
-| Screen | Game Boy / Game Boy Color → Bezel | None, Default, **Classic** (fork, 4:3 screens), AGS-102 (4:3 screens), your PNGs in `Bezels/GB` / `Bezels/GBC` | Classic on 4:3 screens, else None |
+| Screen | Game Boy / Game Boy Color → Bezel | None, Default, **Classic** (fork, 4:3 screens), AGS-102 (4:3 screens), your PNGs in `Bezels/GB` / `Bezels/GBC`. With Integer Scale on: None or Classic only | Classic on 4:3 screens, else None |
+| Screen | Game Boy / Game Boy Color → Integer Scale | On / Off (4:3 screens only): the game at exactly 3x (480×432) instead of 2.67x. Also in game: MENU → Settings → Screen | Off |
 | Gameplay | Keep FF Pitch | On / Off (needs Fast Forward Sound On). Also in game: MENU → Settings → Gameplay | Off |
 | Gameplay | Run-Ahead (original slot, not yet released there) | Off / 1 Frame (GBA on mGBA) | Off |
 
@@ -43,5 +44,5 @@ The main page is General, Screen, Gameplay, Button Cheat Sheet, About. Settings 
 - **Battery**: banner at 15% and 10% (once per discharge); battery % in the bottom-right corner in game on 4:3 screens, with any bezel (not with None).
 - **Fullscreen menus**: on 4:3 screens like the RG35XXSP, Settings, About, Date & Time and the Button Cheat Sheet fill the whole screen (the original slot does the same for the shelves).
 - **GB/GBC bezel and the in-game menu**: the bezel and battery badge stay until the in-game menu or the save state switcher actually opens, then step aside.
-- **About**: the full fork version (e.g. v1.7.0-mod.5.0) is just above the footer. X restarts slot (original slot).
+- **About**: the full fork version (e.g. v1.7.0-mod.6.0) is just above the footer. X restarts slot (original slot).
 - **Standby**: lid shut or a short press of POWER stops drawing until you wake it; after 3 minutes it powers off and resumes next time. Holding POWER powers off (original slot).

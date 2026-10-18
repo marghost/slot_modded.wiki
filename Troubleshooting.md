@@ -8,7 +8,7 @@ The `Logs` folder comes with the original slot's newest launch script (`System/l
 
 | You see | Why |
 |---|---|
-| No bezel on a GB/GBC game | Stretch is on (press R1 for 1:1), or the Bezel row is set to None |
+| No bezel on a GB/GBC game | Stretch is on (press R1 for 1:1), the Bezel row is set to None, or Integer Scale is on with a bezel other than Classic |
 | The SP frame on a GB/GBC game after updating | The card kept the old `ags-102` choice: MENU → Screen → Game Boy / Game Boy Color → Bezel → Classic |
 | No battery % in game | The bezel is set to None, or the in-game menu or save state switcher is open |
 | A favorite disappeared | The ROM file was renamed or removed. It comes back when the file returns under the same name |

@@ -6,7 +6,8 @@ slot uses two layouts on the RG35XXSP:
 - **Framed**, while a game plays and in the save state switcher: the game is drawn on a 720×480 canvas, the RG SP's own size, scaled to 640×427 (×0.889).
   - With the **AGS-102** bezel (the GBA default) the canvas sits **at the top** and the **53 px strip below** shows the GBA SP frame (`System/bezels/640x480.png`) with the battery % badge in its right corner. The frame slides in when a game starts and out when it is ejected.
   - With any **GB/GBC bezel** the canvas is **centred (y 27–454)** and the bezel covers the whole 640×480 screen, the 27 px above and 26 px below included.
-- A GB/GBC game at 1:1 is drawn at 3× on the canvas (480×432). With a GB/GBC bezel it lands at **x 106.7–533.3, y 48.3–432.3** on the screen.
+- A GB/GBC game at 1:1 is drawn at 3× on the canvas (480×432). With a GB/GBC bezel it lands at **x 106.7–533.3, y 48.3–432.3** on the screen, so 2.67× on the panel.
+- **Integer Scale** (MENU → Screen → Game Boy / Game Boy Color): the GB/GBC game skips the canvas scaling and is drawn at exactly **3× on the panel, x 80–560, y 24–456**, so every game pixel is 3×3 screen pixels. The HUD and banners stay on the canvas. The Classic bezel switches to a version with its window there; the other bezels are hidden.
 
 ## What is tuned for it
 

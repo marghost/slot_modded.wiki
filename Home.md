@@ -13,7 +13,7 @@
 | Area | What the fork adds |
 |---|---|
 | Shelves | Favorite heart (or your own sticker), Favorites Show/Hide, Startup Screen, each shelf remembers its game, faster scrolling |
-| In game | Classic GB/GBC bezels made for 640×480 (no black bars with any bezel), battery % badge on every bezel, Keep FF Pitch, low-battery banners, Button Cheat Sheet in the in-game menu |
+| In game | Classic GB/GBC bezels made for 640×480 (no black bars with any bezel), Integer Scale (GB/GBC at exactly 3x), battery % badge on every bezel, Keep FF Pitch, low-battery banners, Button Cheat Sheet in the in-game menu |
 | System | Standby with the lid shut, Button Cheat Sheet, fullscreen menus on 4:3 screens, built-in boot logo |
 
 Install steps are in the [README](https://github.com/marghost/slot_modded#try-this-fork-on-your-device). The full list of changes is in the [CHANGELOG](https://github.com/marghost/slot_modded/blob/main/CHANGELOG.md).
